@@ -1,0 +1,54 @@
+2026-12-02 13:48:59,703 [INFO] 
+cellpose version: 	1.1.0 
+platform:       	darwin 
+python version: 	3.11.17 
+torch version:  	2.14.1
+2026-12-02 13:48:59,704 [INFO] data_path: ['/Users/georgia/Library/CloudStorage/OneDrive-UBC/ubc/2026-2027/NSCI510A/toy data/']
+2026-12-02 13:48:59,704 [INFO] FOUND BINARIES AND DBS IN ['/Users/georgia/Library/CloudStorage/OneDrive-UBC/ubc/2026-2027/NSCI510A/toy data/suite2p_real/results_real/suite2p/plane0/db.npy']
+2026-12-02 13:48:59,704 [INFO] removing previous detection and extraction files, if present
+2026-12-02 13:48:59,704 [INFO] will update settings.npy but not db.npy
+2026-12-02 13:48:59,705 [INFO] >>>>>>>>>>>>>>>>>>>>> PLANE 0 <<<<<<<<<<<<<<<<<<<<<<
+2026-12-02 13:48:59,710 [INFO] torch.device('cuda') not working, using cpu.
+2026-12-02 13:48:59,710 [INFO] Running registration
+2026-12-02 13:48:59,710 [INFO] binary output path: /Users/georgia/Library/CloudStorage/OneDrive-UBC/ubc/2026-2027/NSCI510A/toy data/suite2p_real/results_real/suite2p/plane0/data.bin
+2026-12-02 13:48:59,716 [INFO] NOTE: applying default classifier: /Users/georgia/.suite2p/classifiers/classifier_user.npy
+2026-12-02 13:48:59,717 [INFO] ----------- REGISTRATION
+2026-12-02 13:48:59,717 [INFO] registering 1 channels
+2026-12-02 13:49:00,969 [INFO] Reference frame, 1.13 sec.
+2026-12-02 13:49:00,972 [INFO] Registering 3900 frames in 39 batches
+2026-12-02 13:49:00,989 [INFO] 0%|          | 0/39 [00:00<?, ?it/s]
+2026-12-02 13:49:02,503 [INFO] 100%|##########| 39/39 [00:01<00:00, 25.77it/s]
+2026-12-02 13:49:02,514 [INFO] ----------- Total 2.80 sec
+2026-12-02 13:49:03,429 [INFO] Registration metrics, 0.92 sec.
+2026-12-02 13:49:03,433 [INFO] ----------- ROI DETECTION
+2026-12-02 13:49:03,433 [INFO] Excluding 0 bad frames from detection
+2026-12-02 13:49:03,434 [INFO] Binning movie in chunks of 10 frames
+2026-12-02 13:49:03,436 [INFO] 0%|          | 0/8 [00:00<?, ?it/s]
+2026-12-02 13:49:03,540 [INFO] 100%|##########| 8/8 [00:00<00:00, 76.98it/s]
+2026-12-02 13:49:03,541 [INFO] Binned movie of size [390,124,124] created in 0.11 sec.
+2026-12-02 13:49:03,717 [INFO] NOTE: estimated spatial scale ~6 pixels, time epochs 1.00, threshold 5.00 
+2026-12-02 13:49:03,736 [INFO] max_ROIs set to 5000 - will run for 5000 ROIs or until no more ROIs above threshold are found.
+2026-12-02 13:49:03,742 [INFO] ROIs: 0,	 last score: 177.3820, 	 time: 0.01sec
+2026-12-02 13:49:04,565 [INFO] Detected 179 ROIs, 1.02 sec
+2026-12-02 13:49:04,606 [INFO] Removed 55 ROIs with overlap > 0.75
+2026-12-02 13:49:04,606 [INFO] After removing by overlaps and npix_norm, 124 ROIs remain
+2026-12-02 13:49:04,614 [INFO] ----------- Total 1.18 sec.
+2026-12-02 13:49:04,614 [INFO] ----------- EXTRACTION
+2026-12-02 13:49:04,728 [INFO] Masks created, 0.11 sec.
+2026-12-02 13:49:04,728 [INFO] functional channel:
+2026-12-02 13:49:04,755 [INFO] Extracting fluorescence from 3900 frames in 8 batches
+2026-12-02 13:49:04,756 [INFO] 0%|          | 0/8 [00:00<?, ?it/s]
+2026-12-02 13:49:05,310 [INFO] 100%|##########| 8/8 [00:00<00:00, 14.43it/s]
+2026-12-02 13:49:05,311 [INFO] Extracted fluorescence from 124 ROIs in 3900 frames, 0.58 sec.
+2026-12-02 13:49:05,321 [INFO] ----------- Total 0.71 sec.
+2026-12-02 13:49:05,321 [INFO] ----------- SPIKE DECONVOLUTION
+2026-12-02 13:49:05,548 [INFO] Deconvolving 124 neurons in 1 batches
+2026-12-02 13:49:05,548 [INFO] 0%|          | 0/1 [00:00<?, ?it/s]
+2026-12-02 13:49:05,560 [INFO] 100%|##########| 1/1 [00:00<00:00, 87.07it/s]
+2026-12-02 13:49:05,560 [INFO] ----------- Total 0.24 sec.
+2026-12-02 13:49:05,572 [INFO] ----------- ROI CLASSIFICATION
+2026-12-02 13:49:05,572 [INFO] classifying with stats: ['skew', 'compact', 'npix_norm']
+2026-12-02 13:49:05,572 [INFO] classifier file: /Users/georgia/.suite2p/classifiers/classifier_user.npy
+2026-12-02 13:49:05,608 [INFO] Plane processed in 5.89 sec (can open in GUI).
+2026-12-02 13:49:05,993 [INFO] total = 6.29 sec.
+2026-12-02 13:49:05,993 [INFO] TOTAL RUNTIME 6.29 sec
