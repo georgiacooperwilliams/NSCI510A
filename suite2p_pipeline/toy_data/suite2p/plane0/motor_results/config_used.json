@@ -1,0 +1,91 @@
+{
+  "suite2p_dir": "/Users/georgia/Library/CloudStorage/OneDrive-UBC/ubc/2026-2027/NSCI510A/NSCI510A/suite2p_pipeline/toy_data/suite2p/plane0",
+  "camera_file": "/Users/georgia/Library/CloudStorage/OneDrive-UBC/ubc/2026-2027/NSCI510A/NSCI510A/suite2p_pipeline/toy_data/camera_data_v1.csv",
+  "motor_file": "/Users/georgia/Library/CloudStorage/OneDrive-UBC/ubc/2026-2027/NSCI510A/NSCI510A/suite2p_pipeline/toy_data/motor_data_v1.csv",
+  "output_dir": "/Users/georgia/Library/CloudStorage/OneDrive-UBC/ubc/2026-2027/NSCI510A/NSCI510A/suite2p_pipeline/toy_data/suite2p/plane0/motor_results",
+  "fs": 15.17,
+  "neuropil_coef": 0.5,
+  "baseline_smooth_frames": 15,
+  "baseline_percentile": 20,
+  "baseline_window_s": 60,
+  "min_f0": 20,
+  "dff_smooth_frames": 5,
+  "camera_time_column": "unix_ts",
+  "motor_time_column": "unix_timestamp",
+  "camera_rows_to_skip_at_start": 1,
+  "camera_rows_to_skip_at_end": 0,
+  "write_dff_sheet": true,
+  "add_tif_frame_column": true,
+  "sheet_decimals": 5,
+  "analyses": {
+    "motor_on": [
+      "motor_start",
+      5,
+      20
+    ],
+    "motor_off": [
+      "motor_stop",
+      5,
+      10
+    ]
+  },
+  "primary_analysis": "motor_on",
+  "phases": [
+    [
+      "A",
+      0,
+      4,
+      "orange"
+    ],
+    [
+      "On",
+      4,
+      10,
+      "green"
+    ],
+    [
+      "D",
+      10,
+      14,
+      "red"
+    ],
+    [
+      "Off",
+      14,
+      20,
+      "blue"
+    ]
+  ],
+  "high_reliability": 0.7,
+  "low_reliability": 0.3,
+  "trial_response_window_s": [
+    0.0,
+    10.0
+  ],
+  "response_threshold_sd": 3.0,
+  "rolling_trials": 5,
+  "trend_alpha": 0.05,
+  "show_plots": true,
+  "n_example_cells": 3,
+  "n_random_cells": 10,
+  "roi_pdf_rows": 4,
+  "roi_pdf_columns": 4,
+  "pdf_pages_to_show": 1,
+  "trial_heatmap_rois": [],
+  "make_session_raster": false,
+  "standardize_features": false,
+  "n_pcs_to_show": 30,
+  "n_pcs": 15,
+  "n_neighbors": 20,
+  "cluster_resolution": 0.5,
+  "umap_min_dist": 0.9,
+  "random_seed": 0,
+  "resolution_sweep": [
+    0.1,
+    0.2,
+    0.3,
+    0.5,
+    0.75,
+    1.0
+  ]
+}
