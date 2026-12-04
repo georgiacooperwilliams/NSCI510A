@@ -54,9 +54,13 @@ Download the dataset from the Dataverse. For the analysis you need only the two 
 README.md: this file
 #### folder: suite2p_pipeline - contains all Github contents except the README. All folders discussed below are housed within this folder.
 subfolder: final_scripts - contains the final version of all three scripts: the full pipeline, the cleaning-only script, and the analysis-only script
+
 subfolder: archived_scripts - contains interim versions of the final script
+
 subfolder: raw_data - contains some of the raw data used for the initial development of this pipeline. Importantly, permission to use the raw data was provided on the basis that it not be shared with others, and so most of the raw data files. However, the camera (camera_data_v1) and motor csv (motor_data_v1) files are provided so that individuals can see the structure of the data.
+
 subfolder: toy_data - contains synthetic data created so that users can run the pipeline themselves, including a camera data file, motor data file, and suite2p folder with synthetic suite2p output. A synthetic 2-photon imaging video was also created and can be run through Suite2P. This video can be found in the Dataverse linked above.
+
 subfolder: toy_results - contains analysis results for the toy data set provided. Divided into four folders for each step of the analysis: cleaning_and_preprocessing, population_and_cell, reliability, clustering. 
 
 The notebook is organised in numbered sections, each a markdown heading followed by one code cell: imports, CONFIG, small helpers, computations, run the computations, then a series of plot cells.
